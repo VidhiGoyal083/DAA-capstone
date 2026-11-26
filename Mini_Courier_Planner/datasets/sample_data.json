@@ -1,0 +1,154 @@
+{
+  "depot": "Depot",
+  "vehicle_capacity": 8,
+  "parcels": [
+    {
+      "id": "P1",
+      "name": "Medicine Box",
+      "destination": "A",
+      "weight": 2,
+      "priority": 5,
+      "deadline": "10:00",
+      "value": 90
+    },
+    {
+      "id": "P2",
+      "name": "Books",
+      "destination": "B",
+      "weight": 4,
+      "priority": 3,
+      "deadline": "12:00",
+      "value": 60
+    },
+    {
+      "id": "P3",
+      "name": "Laptop",
+      "destination": "C",
+      "weight": 3,
+      "priority": 5,
+      "deadline": "11:00",
+      "value": 100
+    },
+    {
+      "id": "P4",
+      "name": "Clothes",
+      "destination": "D",
+      "weight": 5,
+      "priority": 2,
+      "deadline": "15:00",
+      "value": 40
+    },
+    {
+      "id": "P5",
+      "name": "Documents",
+      "destination": "B",
+      "weight": 1,
+      "priority": 4,
+      "deadline": "09:30",
+      "value": 80
+    },
+    {
+      "id": "P6",
+      "name": "Shoes",
+      "destination": "E",
+      "weight": 3,
+      "priority": 3,
+      "deadline": "13:00",
+      "value": 55
+    }
+  ],
+  "graph": {
+    "Depot": [
+      [
+        "A",
+        4
+      ],
+      [
+        "B",
+        6
+      ],
+      [
+        "C",
+        7
+      ]
+    ],
+    "A": [
+      [
+        "Depot",
+        4
+      ],
+      [
+        "B",
+        2
+      ],
+      [
+        "D",
+        5
+      ]
+    ],
+    "B": [
+      [
+        "Depot",
+        6
+      ],
+      [
+        "A",
+        2
+      ],
+      [
+        "C",
+        3
+      ],
+      [
+        "D",
+        4
+      ],
+      [
+        "E",
+        6
+      ]
+    ],
+    "C": [
+      [
+        "Depot",
+        7
+      ],
+      [
+        "B",
+        3
+      ],
+      [
+        "E",
+        2
+      ]
+    ],
+    "D": [
+      [
+        "A",
+        5
+      ],
+      [
+        "B",
+        4
+      ],
+      [
+        "E",
+        3
+      ]
+    ],
+    "E": [
+      [
+        "B",
+        6
+      ],
+      [
+        "C",
+        2
+      ],
+      [
+        "D",
+        3
+      ]
+    ]
+  }
+}
